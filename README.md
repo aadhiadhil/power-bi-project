@@ -53,7 +53,6 @@ Muhammad Adhil
 Data Analytics | Power BI | Excel | SQL | Tableau
 
 
-
  Dashboard Preview
 
  1. Banking Overview Dashboard
