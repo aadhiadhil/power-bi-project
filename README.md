@@ -54,14 +54,16 @@ Data Analytics | Power BI | Excel | SQL | Tableau
 
 Dashboard Preview
 
+Dashboard Preview
+
 1. Banking Overview Dashboard
 
-"Banking Overview" (Screenshots/Banking%20Overview%20dashboard.png)
+"Banking Overview Dashboard" (Screenshots/Banking%20Overview%20dashboard.png)
 
 2. Digital Payment Dashboard
 
-"Digital Payment" (Screenshots/Digital%20Payment%20dashboard.png)
+"Digital Payment Dashboard" (Screenshots/Digital%20Payment%20dashboard.png)
 
 3. Bank Performance Dashboard
 
-"Bank Performance" (Screenshots/bank%20performance%20dashboard.png)
+"Bank Performance Dashboard" (Screenshots/bank%20performance%20dashboard.png)
